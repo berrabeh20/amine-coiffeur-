@@ -1,0 +1,7 @@
+{
+  "name": "Amine Coiffeur",
+  "description": "A luxury, modern barber booking application with a black and gold theme, tailored for the Arabic-speaking market.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
